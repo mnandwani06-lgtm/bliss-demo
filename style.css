@@ -1,0 +1,27 @@
+
+:root{--accent:#4f46e5;--teal:#06b6d4;--muted:#64748b;--bg:#f6f8fb;}
+*{box-sizing:border-box;font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+body{margin:0;background:var(--bg);color:#0f172a}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;background:linear-gradient(90deg,var(--accent),var(--teal));color:white}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:52px;height:52px;border-radius:10px;background:rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;font-weight:700}
+.container{display:flex;gap:18px;max-width:1100px;margin:22px auto;padding:0 18px}
+.left{flex:1}
+.right{width:340px}
+.card{background:white;padding:14px;border-radius:10px;box-shadow:0 6px 18px rgba(15,23,42,0.06);margin-bottom:18px}
+.card-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.weekgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:10px}
+.day{min-height:160px;padding:8px;border-radius:8px;border:1px solid #eef2ff;background:linear-gradient(180deg,#fff,#fbfdff);position:relative}
+.day .dhead{font-size:13px;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+.slot{background:#eef2ff;border-left:4px solid var(--accent);padding:8px;margin-top:8px;border-radius:6px;font-size:13px;display:flex;justify-content:space-between;align-items:center}
+.pill{padding:8px;border-radius:8px;border:1px solid #eef2ff;background:#ffffff;cursor:pointer;margin-right:6px}
+.form-row{display:flex;gap:8px;align-items:center;margin-top:8px}
+.input, input, select{padding:8px;border-radius:8px;border:1px solid #e6eef8;font-size:14px}
+.btn{padding:8px 10px;border-radius:8px;border:none;background:#eef2ff;cursor:pointer}
+.btn.primary{background:var(--accent);color:white}
+.wf{width:100%;border-radius:6px;margin-top:8px}
+.modal{position:fixed;inset:0;background:rgba(2,6,23,0.45);display:flex;align-items:center;justify-content:center}
+.modal-card{width:540px;background:white;padding:18px;border-radius:10px}
+.err{color:#b91c1c;margin-top:8px}
+.small{font-size:13px;color:var(--muted)}
+.muted{color:var(--muted);font-size:13px}

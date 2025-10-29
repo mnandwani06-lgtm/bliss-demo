@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Bliss – Provider Availability Manager (Prototype)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="logo">B</div><div>
+      <h1>Bliss – Provider Availability Manager (Prototype)</h1>
+      <div class="sub">ProDigi 6.0 | XLRI Jamshedpur | by Mohit Nandwani</div>
+    </div></div>
+    <div class="actions"><a class="btn" href="#try">Try Demo</a><a class="btn" id="exportBtn">Export</a></div>
+  </header>
+
+  <main class="container">
+    <section class="left">
+      <div class="card">
+        <div class="card-head"><strong>Weekly Calendar</strong><span class="muted"> Double-click a day to add a slot</span></div>
+        <div id="week" class="weekgrid"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><strong>AI Suggestions</strong><span class="muted"> (mock)</span></div>
+        <div id="aiPanel" class="aipanel">
+          <button class="pill" data-day="mon">Suggest Mon</button>
+          <button class="pill" data-day="tue">Suggest Tue</button>
+          <button class="pill" data-day="wed">Suggest Wed</button>
+          <button class="pill" data-day="thu">Suggest Thu</button>
+          <button class="pill" data-day="fri">Suggest Fri</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="right">
+      <div class="card">
+        <div class="card-head"><strong>Quick Add</strong></div>
+        <div class="form-row"><input id="qaDate" type="date"><input id="qaStart" type="time" value="09:00"><input id="qaEnd" type="time" value="10:00"></div>
+        <div class="form-row"><input id="qaBefore" type="number" value="10" min="0"><input id="qaAfter" type="number" value="10" min="0"></div>
+        <div class="form-row"><button id="qaAdd" class="btn">Add Slot</button><button id="blkAdd" class="btn">Blackout</button></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><strong>Wireframes</strong></div>
+        <img src="wf_service_creation.png" alt="service" class="wf">
+        <img src="wf_availability_editor.png" alt="editor" class="wf">
+      </div>
+
+      <div class="card">
+        <div class="card-head"><strong>README</strong></div>
+        <div class="muted small">After uploading to GitHub Pages, your site will be at:<br><code>https://&lt;username&gt;.github.io/bliss-demo/</code></div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" style="display:none">
+    <div class="modal-card">
+      <h3 id="modalTitle">Add Slot</h3>
+      <div class="form-row"><label>Date</label><input id="mDate" type="date"></div>
+      <div class="form-row"><label>Start</label><input id="mStart" type="time"></div>
+      <div class="form-row"><label>End</label><input id="mEnd" type="time"></div>
+      <div class="form-row"><label>Before</label><input id="mBefore" type="number" value="10"></div>
+      <div class="form-row"><label>After</label><input id="mAfter" type="number" value="10"></div>
+      <div class="form-row"><label>Recurring</label><select id="mRec"><option value=\"no\">No</option><option value=\"weekly\">Weekly</option></select></div>
+      <div class="form-actions"><button id="saveSlot" class="btn primary">Save</button><button id="cancelSlot" class="btn">Cancel</button></div>
+      <div id="modalErr" class="err"></div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
